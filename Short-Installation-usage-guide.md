@@ -7,14 +7,14 @@ To compile yourself use mvn in the root direcory of this project:
 
 All you need is java (>=8), a database (tested with mysql, postgres should also be possible, ask for help) and a directory-structure with files like this (attention: you have to edit the config-files):
 
- `|- telegrambot-x.y.z.jar`
- `|- config - botconfig.properties`
- `|- config - groupraidmonsters.txt`
- `|- config - geofences.txt`
- `|- config - groupchatid.txt`
- `|- config - groupgeofences.txt`
- `|- config - groupiv.txt`
- `|- config - groupmonsters.txt`
+ `|- telegrambot-x.y.z.jar`<br>
+ `|- config - botconfig.properties`<br>
+ `|- config - groupraidmonsters.txt`<br>
+ `|- config - geofences.txt`<br>
+ `|- config - groupchatid.txt`<br>
+ `|- config - groupgeofences.txt`<br>
+ `|- config - groupiv.txt`<br>
+ `|- config - groupmonsters.txt`<br>
  
 Then you should be able to start from this directory with something like
 
