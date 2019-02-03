@@ -18,4 +18,4 @@ All you need is java (>=8), a database (tested with mysql, postgres should also 
  
 Then you should be able to start from this directory with something like
 
-`java -Dext.properties.dir=file:$PWD/config -XX:CompressedClassSpaceSize=190m -XX:MetaspaceSize=256M -Xmx600m -jar telegrambot-x.y.z.jar`
+`java -Dext.properties.dir=file:$PWD/config -XX:CompressedClassSpaceSize=190m -XX:MetaspaceSize=256M -Xmx600m -jar telegrambot-x.y.z-exec.jar`
