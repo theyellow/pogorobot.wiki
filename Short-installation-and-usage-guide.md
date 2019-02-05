@@ -2,7 +2,7 @@
 
 * Database (atm only mySQL, i'm working on Postgres)
 * Java 8 or higher
-* at least 400 MB RAM available - e.g. Raspi works here ;) 
+* at least 400 MB RAM available - e.g. Raspi running here for small community here ;) 
 
 ## Getting your executable jar
 
@@ -18,16 +18,17 @@ in ./target/ you'll find the compiled jar, the right one should end with _-exec.
 
 ## Configuration
 
-In your runtime-folder you should have a directory-structure with files like below, you can download directly from GitHub [example-files](https://github.com/theyellow/pogorobot/tree/master/config-example)
+In your runtime-folder you should have a directory-structure with files like below (name of directory doesn't
+matter), you can download directly from GitHub [example-files](https://github.com/theyellow/pogorobot/tree/master/config-example)
 
- `|- telegrambot-x.y.z-exec.jar`<br>
- `|- config - botconfig.properties`<br>
- `|- config - groupraidmonsters.txt`<br>
- `|- config - geofences.txt`<br>
- `|- config - groupchatid.txt`<br>
- `|- config - groupgeofences.txt`<br>
- `|- config - groupiv.txt`<br>
- `|- config - groupmonsters.txt`<br>
+ `~/telegrambot/telegrambot-x.y.z-exec.jar`<br>
+ `~/telegrambot/config/botconfig.properties`<br>
+ `~/telegrambot/config/groupraidmonsters.txt`<br>
+ `~/telegrambot/config/geofences.txt`<br>
+ `~/telegrambot/config/groupchatid.txt`<br>
+ `~/telegrambot/config/groupgeofences.txt`<br>
+ `~/telegrambot/config/groupiv.txt`<br>
+ `~/telegrambot/config/groupmonsters.txt`<br>
  
 The main configuration file is config/botconfig.properties, there you should adjust main settings like bot-token and database connection.
 
@@ -37,7 +38,7 @@ When you're done with configuration you can run your bot with java.
 
 ## Run your bot
 
-Now you should be able to start from this directory with something similar like 
+Now you are able to start from this directory with something similar like 
 
 `java -Dext.properties.dir=file:$PWD/config -XX:CompressedClassSpaceSize=190m -XX:MetaspaceSize=256M -Xmx600m -jar telegrambot-x.y.z-exec.jar`
 <br>
