@@ -7,7 +7,7 @@
 ## Preparation:
 
 For MySQL/MariaDB only:
-Set storage engine to innoDB because transaction are used. Non-transactional engines like MyISAM are not working...
+Set storage engine to innoDB because transaction are used. Non-transactional engines like MyISAM are not tested...
 The easiest way is editing mysql config file (my.cnf or my.ini depending on your operation system) and set the default storageEngine:
 Your just have to add the line 
 `default-storage-engine = InnoDB `
