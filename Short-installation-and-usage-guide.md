@@ -1,20 +1,33 @@
 ## Prerequesits:
 
-* Database (atm only mySQL, i'm working on Postgres)
+* Database (MySQL/MariaDB or PostgreSQL)
 * Java 8 or higher
 * at least 400 MB RAM available - e.g. Raspi running here for small community here ;) 
+
+## Preparation:
+
+For MySQL/MariaDB only:
+Set storage engine to innoDB because transaction are used. Non-transactional engines like MyISAM are not working...
+The easiest way is editing mysql config file (my.cnf or my.ini depending on your operation system) and set the default storageEngine:
+Your just have to add the line 
+`default-storage-engine = InnoDB `
+under the `[mysqld]` section
+
+Now you build your own, empty database:
+
+`CREATE DATABASE telegramdb;`
 
 ## Getting your executable jar
 
 There are 2 ways:
 
-* If you have a compiled jar you can just begin. (Precompiled by Travis CI -> [pogorobot-1.0.5-exec.jar](https://dl.bintray.com/theyellow/repo/io/github/theyellow/pogorobot/1.0.5/pogorobot-1.0.5-exec.jar) )
+* If you have a compiled jar you can just begin. (Precompiled by Travis CI -> [pogorobot-1.0.6-exec.jar](https://dl.bintray.com/theyellow/repo/io/github/theyellow/pogorobot/1.0.6/pogorobot-1.0.6-exec.jar) )
 
-* Compile yourself, use mvn in the root direcory of this project: 
-
-`mvn clean install`
-
-in ./target/ you'll find the compiled jar, the right one should end with _-exec.jar_ . Copy it to the folder where you want to run your bot.
+* Compile yourself, use mvn in the root direcory of this project: <br>
+***
+`mvn clean install`<br>
+In ./target/ you'll find the compiled jar, the right one should end with _-exec.jar_ . Copy it to the folder where you want to run your bot.<br>
+***
 
 ## Configuration
 
@@ -32,7 +45,7 @@ matter), you can download directly from GitHub [example-files](https://github.co
  
 The main configuration file is config/botconfig.properties, there you should adjust main settings like bot-token and database connection.
 
-The other files are for configuring the bot for all your groups and channels. Also define the areas there that your users should be able to choose in your bot.
+The other files are for configuring all your groups and channels. You can also define the areas there that your users should be able to choose in your bot. This configuration is a little bit complex, another Wiki-page coming soon will help you creating your own set of config-files.
 
 When you're done with configuration you can run your bot with java.
 
@@ -40,6 +53,4 @@ When you're done with configuration you can run your bot with java.
 
 Now you are able to start from this directory with something similar like 
 
-`java -Dext.properties.dir=file:$PWD/config -XX:CompressedClassSpaceSize=190m -XX:MetaspaceSize=256M -Xmx600m -jar telegrambot-x.y.z-exec.jar`
-<br>
-(This is a low-memory-profile for Raspi, change memory-settings if you have more)
+`java -Dext.properties.dir=file:$PWD/config -jar telegrambot-x.y.z-exec.jar`
