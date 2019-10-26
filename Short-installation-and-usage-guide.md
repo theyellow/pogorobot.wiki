@@ -21,7 +21,7 @@ Now you build your own, empty database:
 
 There are 2 ways:
 
-* If you have a compiled jar you can just begin. (Precompiled by Travis CI -> [pogorobot-1.0.6-exec.jar](https://dl.bintray.com/theyellow/repo/io/github/theyellow/pogorobot/1.0.6/pogorobot-1.0.6-exec.jar) )
+* If you have a compiled jar you can just begin. (Precompiled by Travis CI -> [pogorobot-1.1.0-exec.jar](https://dl.bintray.com/theyellow/repo/io/github/theyellow/pogorobot/1.1.0/pogorobot-1.1.0-exec.jar) )
 
 * Compile yourself, use mvn in the root direcory of this project: <br>
 ***
