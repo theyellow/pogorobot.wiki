@@ -23,9 +23,12 @@ There are 2 ways:
 
 * If you have a compiled jar you can just begin. (Precompiled by Travis CI -> [pogorobot-1.1.0-exec.jar](https://dl.bintray.com/theyellow/repo/io/github/theyellow/pogorobot/1.1.0/pogorobot-1.1.0-exec.jar) )
 
-* Compile yourself, use mvn in the root direcory of this project: <br>
+* Compile yourself, use mvn in the root direcory of this project and use according to your database: <br>
 ***
-`mvn clean install`<br>
+`mvn clean install -P mysql`<br>
+or<br>
+`mvn clean install -P postgres`<br>
+
 In ./target/ you'll find the compiled jar, the right one should end with _-exec.jar_ . Copy it to the folder where you want to run your bot.<br>
 ***
 
