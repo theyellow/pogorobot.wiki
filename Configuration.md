@@ -85,7 +85,7 @@ There are many different possibilities, to create your own filterset for your ch
 
 In dts.json it is possible to create your own format for your messages. You can define texts for messages of mons with iv, mons without iv, raids and eggs. 
 
-See the possible variables you can use and possibilities of telegram markdown syntax (it doesn't  matter if you use {{...}} or {{{...}}}):
+See the possible variables you can use and possibilities of telegram markdown syntax (and it doesn't  matter if you use {{...}} or {{{...}}}):
 ```
 {{id}}         | id of pokemon
 {{name}}       | name of pokemon
@@ -96,6 +96,7 @@ See the possible variables you can use and possibilities of telegram markdown sy
 {{googlemap}}  | google-url with lat/lon
 {{applemap}}   | apple-url with lat/lon
 {{clockEmoji}} | emoji with clock 
+{{raidtitle}}  | used for display Raid title depending from level (Level 6 will be "Mega-Raid", and below "Raid Level {{level}})
 ```
 Example:
 ```
@@ -114,7 +115,7 @@ Example:
 		"description": "\n  [Google Maps]({{{googlemap}}}) {{globeEmoji}} [Apple Maps]({{{applemap}}})"
 	},
 	"raid": {
-		"text": "*Raid Level {{level}} - {{name}}* {{clockEmoji}} {{begin}} - {{end}} {{weatherEmoji}} \n[{{gymname}}]({{{imgurl}}}){{flagemoji}}",
+		"text": "*{{raidtitle}} - {{name}}* {{clockEmoji}} {{begin}} - {{end}} {{weatherEmoji}} \n[{{gymname}}]({{{imgurl}}}){{flagemoji}}",
 		"description": "\n{{globeEmoji}} [Google Maps]({{{mapurl}}})     {{pushpinEmoji}} [Apple Maps]({{{applemap}}})",
 		"color": "{{color}}",
 		"url": "{{{mapurl}}}",
